@@ -1,0 +1,6 @@
+{
+  "name": "Konekt",
+  "description": "AI Workspace Assistant with Gmail and Google Drive connectors for mobile and desktop.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
